@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>健康觉醒 · 播客</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Noto+Serif+SC:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ░░ NAV ░░ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-leaf">🌿</span>
+        <span class="logo-text">健康觉醒</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#episodes">节目</a></li>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#topics">主题</a></li>
+        <li><a href="#subscribe" class="nav-cta">订阅</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="grain"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal-up">
+        <span class="eyebrow-dot"></span>
+        <span>健康 · 科学 · 生命力</span>
+      </div>
+      <h1 class="hero-title reveal-up" style="--delay:0.1s">
+        <span class="title-serif">唤醒你</span><br>
+        <span class="title-bold">身体的</span><br>
+        <span class="title-serif title-italic">本能智慧</span>
+      </h1>
+      <p class="hero-desc reveal-up" style="--delay:0.25s">
+        每一次呼吸，都是重生的开始。用科学对话身体，找到属于你的生命节奏。
+      </p>
+      <div class="hero-actions reveal-up" style="--delay:0.35s">
+        <a href="#episodes" class="btn btn-primary">探索节目</a>
+        <a href="#subscribe" class="btn btn-ghost">立即订阅</a>
+      </div>
+      <div class="hero-stats reveal-up" style="--delay:0.45s">
+        <div class="stat">
+          <span class="stat-num" data-count="128">0</span>
+          <span class="stat-label">期节目</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="50000">0</span>
+          <span class="stat-label">次收听</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="4">0</span>
+          <span class="stat-label">年经验</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right" style="--delay:0.2s">
+      <div class="podcast-card-3d">
+        <div class="pc3d-inner">
+          <div class="pc3d-cover">
+            <div class="cover-pattern"></div>
+            <div class="cover-content">
+              <span class="cover-label">NOW PLAYING</span>
+              <h3>睡眠是最好的药</h3>
+              <p>EP 01 · 48:32</p>
+            </div>
+            <div class="cover-equalizer">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="pc3d-player">
+            <div class="player-progress">
+              <div class="progress-bar">
+                <div class="progress-fill"></div>
+                <div class="progress-thumb"></div>
+              </div>
+              <div class="progress-times">
+                <span>12:45</span>
+                <span>48:32</span>
+              </div>
+            </div>
+            <div class="player-controls">
+              <button class="ctrl-btn ctrl-prev">⏮</button>
+              <button class="ctrl-btn ctrl-play" id="playBtn">▶</button>
+              <button class="ctrl-btn ctrl-next">⏭</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="float-tag tag-1">🧬 细胞自噬</div>
+      <div class="float-tag tag-2">🫁 呼吸科学</div>
+      <div class="float-tag tag-3">⚡ 生物节律</div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>向下探索</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ░░ MARQUEE ░░ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>睡眠科学</span>
+      <span class="sep">✦</span>
+      <span>营养医学</span>
+      <span class="sep">✦</span>
+      <span>心理韧性</span>
+      <span class="sep">✦</span>
+      <span>运动处方</span>
+      <span class="sep">✦</span>
+      <span>肠道健康</span>
+      <span class="sep">✦</span>
+      <span>冷热疗法</span>
+      <span class="sep">✦</span>
+      <span>禁食科学</span>
+      <span class="sep">✦</span>
+      <span>压力管理</span>
+      <span class="sep">✦</span>
+      <span>睡眠科学</span>
+      <span class="sep">✦</span>
+      <span>营养医学</span>
+      <span class="sep">✦</span>
+      <span>心理韧性</span>
+      <span class="sep">✦</span>
+      <span>运动处方</span>
+      <span class="sep">✦</span>
+      <span>肠道健康</span>
+      <span class="sep">✦</span>
+      <span>冷热疗法</span>
+      <span class="sep">✦</span>
+      <span>禁食科学</span>
+      <span class="sep">✦</span>
+      <span>压力管理</span>
+      <span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-up">
+          <div class="about-portrait">
+            <div class="portrait-placeholder">
+              <div class="portrait-initials">马扬</div>
+              <div class="portrait-rings">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <div class="ring ring-3"></div>
+              </div>
+            </div>
+            <div class="about-badge">
+              <span class="badge-icon">🎙</span>
+              <span>主播 & 健康研究者</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-eyebrow reveal-up">关于主播</div>
+          <h2 class="section-title reveal-up" style="--delay:0.1s">
+            <span class="serif">用科学的语言</span><br>
+            讲述健康的故事
+          </h2>
+          <p class="about-desc reveal-up" style="--delay:0.2s">
+            我是马扬，一个对健康科学充满热情的探索者。多年来深入研究睡眠医学、营养科学与心理韧性，希望把复杂的科学研究转化为你能立刻行动的生活智慧。
+          </p>
+          <p class="about-desc reveal-up" style="--delay:0.25s">
+            每一期节目，我都会直接与顶级研究人员、医生和实践者对话，为你带来最前沿、最有价值的健康洞见。
+          </p>
+          <div class="about-values reveal-up" style="--delay:0.3s">
+            <div class="value-item">
+              <span class="value-icon">🔬</span>
+              <span>科学循证</span>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">💬</span>
+              <span>真实对话</span>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">🌱</span>
+              <span>可行改变</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ EPISODES ░░ -->
+  <section class="episodes" id="episodes">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow reveal-up">最新节目</div>
+        <h2 class="section-title reveal-up" style="--delay:0.1s">
+          精选<span class="serif">内容</span>
+        </h2>
+      </div>
+      <div class="episodes-grid" id="episodesGrid">
+        <!-- Populated by JS -->
+      </div>
+      <div class="episodes-more reveal-up">
+        <a href="#" class="btn btn-outline">查看全部节目</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ TOPICS ░░ -->
+  <section class="topics" id="topics">
+    <div class="topics-bg">
+      <div class="blob blob-t1"></div>
+    </div>
+    <div class="container">
+      <div class="section-eyebrow reveal-up" style="color:var(--cream)">探索主题</div>
+      <h2 class="section-title reveal-up" style="--delay:0.1s; color:var(--cream)">
+        <span class="serif">每个领域</span><br>
+        都是健康的入口
+      </h2>
+      <div class="topics-grid">
+        <div class="topic-card reveal-up" style="--delay:0.05s">
+          <div class="topic-icon">😴</div>
+          <h3>睡眠科学</h3>
+          <p>18 期节目</p>
+        </div>
+        <div class="topic-card reveal-up" style="--delay:0.1s">
+          <div class="topic-icon">🥦</div>
+          <h3>营养与饮食</h3>
+          <p>24 期节目</p>
+        </div>
+        <div class="topic-card reveal-up" style="--delay:0.15s">
+          <div class="topic-icon">🧠</div>
+          <h3>心理健康</h3>
+          <p>21 期节目</p>
+        </div>
+        <div class="topic-card reveal-up" style="--delay:0.2s">
+          <div class="topic-icon">🏃</div>
+          <h3>运动恢复</h3>
+          <p>16 期节目</p>
+        </div>
+        <div class="topic-card reveal-up" style="--delay:0.25s">
+          <div class="topic-icon">🌿</div>
+          <h3>草本与补剂</h3>
+          <p>12 期节目</p>
+        </div>
+        <div class="topic-card reveal-up" style="--delay:0.3s">
+          <div class="topic-icon">⏳</div>
+          <h3>抗衰与长寿</h3>
+          <p>19 期节目</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SUBSCRIBE ░░ -->
+  <section class="subscribe" id="subscribe">
+    <div class="container">
+      <div class="subscribe-box reveal-up">
+        <div class="subscribe-glow"></div>
+        <div class="sub-eyebrow">保持联结</div>
+        <h2 class="sub-title">
+          <span class="serif">不错过任何</span><br>
+          一次健康对话
+        </h2>
+        <p class="sub-desc">每周一期新节目，直达你的收听平台。同时获取精选文章和独家研究摘要。</p>
+        <form class="sub-form" id="subForm">
+          <input type="email" placeholder="输入你的邮箱地址" class="sub-input" required />
+          <button type="submit" class="btn btn-primary">免费订阅</button>
+        </form>
+        <div class="platform-links">
+          <span class="platform-label">也可以在这里找到我</span>
+          <div class="platforms">
+            <a href="#" class="platform-btn" title="Apple Podcasts">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 4c1.305 0 2.395.44 3.27 1.32C16.145 6.2 16.585 7.29 16.585 8.595v1.655c0 .83-.11 1.595-.33 2.295-.22.7-.55 1.335-1 1.905-.45.57-1.015 1.015-1.695 1.34-.68.325-1.455.49-2.325.49-.87 0-1.645-.165-2.325-.49-.68-.325-1.245-.77-1.695-1.34-.45-.57-.78-1.205-1-1.905-.22-.7-.33-1.465-.33-2.295V8.595c0-1.305.44-2.395 1.315-3.275C8.005 4.44 9.095 4 12 4zm.265 2.65c-.88 0-1.625.31-2.235.93-.61.62-.915 1.37-.915 2.25v1.34c0 .88.305 1.63.915 2.25.61.62 1.355.93 2.235.93.88 0 1.625-.31 2.235-.93.61-.62.915-1.37.915-2.25V9.83c0-.88-.305-1.63-.915-2.25-.61-.62-1.355-.93-2.235-.93zM12 17c1.38 0 2.5 1.12 2.5 2.5S13.38 22 12 22s-2.5-1.12-2.5-2.5S10.62 17 12 17z"/></svg>
+              <span>Apple</span>
+            </a>
+            <a href="#" class="platform-btn" title="Spotify">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+              <span>Spotify</span>
+            </a>
+            <a href="#" class="platform-btn" title="小红书">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+              <span>小红书</span>
+            </a>
+            <a href="#" class="platform-btn" title="微信">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-3.895-6.348-7.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.11.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.49.49 0 0 1 .177-.554 7.228 7.228 0 0 0 2.501-4.634c0-3.359-2.69-6.059-6.06-6.109zM14.75 11.9c.535 0 .968.44.968.983a.976.976 0 0 1-.968.983.976.976 0 0 1-.969-.983c0-.543.433-.983.969-.983zm4.85 0c.535 0 .968.44.968.983a.976.976 0 0 1-.968.983.976.976 0 0 1-.969-.983c0-.543.433-.983.969-.983z"/></svg>
+              <span>微信</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-leaf">🌿</span>
+          <span class="logo-text">健康觉醒</span>
+        </div>
+        <p class="footer-copy">© 2024 健康觉醒播客 · 马扬 · 用科学对话身体</p>
+        <div class="footer-links">
+          <a href="#">隐私政策</a>
+          <a href="#">联系我们</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
